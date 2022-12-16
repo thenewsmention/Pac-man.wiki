@@ -8,4 +8,4 @@ Google created the google doodle on the 30th anniversary of Pac-Man. It was a mi
 
 Know more about the Pac-man video game:
 
-[https://www.thenewsmention.com/what-is-pac-man-game.../]
+[Pac-man video games. Know more:](https://www.thenewsmention.com/what-is-pac-man-game-check-pac-man-30th-anniversary-celebrated-by-google-doodle/?fbclid=IwAR3PKwV5jh7-RXqZ3uP_8rg8PKHYhdc9H84w64j9JRQo8gVS7JMlrUDwm0M)
